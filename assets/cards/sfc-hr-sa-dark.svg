@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="188" viewBox="0 0 540 188" role="img" aria-label="SFC Odoo HR SA">
+
+  <defs>
+    <linearGradient id="g-card-dark-sfc-hr-sa" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="0.55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="fade-card-dark-sfc-hr-sa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0B1220" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-card-dark-sfc-hr-sa" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <filter id="soft-card-dark-sfc-hr-sa" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="540" height="188" rx="18" fill="#111827" stroke="#1E293B"/>
+  <rect x="0" y="0" width="6" height="188" rx="3" fill="url(#g-card-dark-sfc-hr-sa)"/>
+  <text x="28" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.6" fill="#38BDF8">HR  ·  SAUDI</text>
+  <text x="28" y="70" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">SFC Odoo HR SA</text>
+  <text x="28" y="102" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8">Saudi-localized HR addons for Odoo.</text>
+  <text x="28" y="124" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#94A3B8">Payroll, policy, and local compliance.</text>
+  <rect x="28" y="146" width="112" height="24" rx="12" fill="#0F172A" stroke="#334155"/>
+  <text x="40" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#14B8A6">Python · HR</text>
+  <circle cx="508" cy="32" r="5" fill="#14B8A6">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

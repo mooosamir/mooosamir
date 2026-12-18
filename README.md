@@ -29,7 +29,7 @@
     <img alt="sh.instploy.com" src="./assets/badge-sh-dark.svg" height="36">
   </picture>
 </a>
-<a href="mailto:contact@instploy.com">
+<a href="mailto:info@instploy.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-email-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/badge-email-light.svg">
@@ -220,7 +220,7 @@ MCP bridges, JSON-RPC automation, and agent-driven Odoo operations for internal 
 &nbsp;·&nbsp;
 <a href="https://sh.instploy.com">sh.instploy.com</a>
 &nbsp;·&nbsp;
-<a href="mailto:contact@instploy.com">contact@instploy.com</a>
+<a href="mailto:info@instploy.com">info@instploy.com</a>
 
 <br/><br/>
 

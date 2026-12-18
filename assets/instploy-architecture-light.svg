@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-label="InstPloy architecture">
+
+  <defs>
+    <linearGradient id="g-arch-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0369A1"/>
+      <stop offset="0.55" stop-color="#0284C7"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="fade-arch-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-arch-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+    <filter id="soft-arch-light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1100" height="360" rx="20" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect width="1100" height="360" rx="20" fill="url(#grid-arch-light)" opacity="0.35"/>
+  <text x="36" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2.4" fill="#0284C7">INSTPLOY CONTROL PLANE</text>
+  <text x="36" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0B1220">From a company name to a live Odoo environment</text>
+
+  <g fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round">
+    <path d="M204 157 H250"/>
+    <path d="M418 157 H464"/>
+    <path d="M632 157 H656 V105 H678"/>
+    <path d="M632 157 H656 V203 H678"/>
+    <path d="M846 105 H868 V157 H890"/>
+    <path d="M846 203 H868 V157 H890"/>
+  </g>
+  <g fill="#0F766E">
+    <circle r="4.5"><animateMotion dur="2.8s" repeatCount="indefinite" path="M204 157 H250"/></circle>
+    <circle r="4.5"><animateMotion dur="2.8s" begin="0.4s" repeatCount="indefinite" path="M418 157 H464"/></circle>
+    <circle r="4.5"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M632 157 H656 V105 H678"/></circle>
+    <circle r="4.5"><animateMotion dur="2.4s" begin="1.1s" repeatCount="indefinite" path="M632 157 H656 V203 H678"/></circle>
+    <circle r="4.5"><animateMotion dur="2.2s" begin="1.5s" repeatCount="indefinite" path="M846 105 H868 V157 H890"/></circle>
+  </g>
+  
+    <g>
+      <rect x="36" y="118" width="168" height="78" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+      <text x="120.0" y="152" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B1220">Company repo</text>
+      <text x="120.0" y="174" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">GitHub per tenant</text>
+    </g>
+    <g>
+      <rect x="250" y="118" width="168" height="78" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+      <text x="334.0" y="152" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B1220">Branches</text>
+      <text x="334.0" y="174" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">dev · staging · prod</text>
+    </g>
+    <g>
+      <rect x="464" y="118" width="168" height="78" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+      <text x="548.0" y="152" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B1220">CI build</text>
+      <text x="548.0" y="174" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">image per branch</text>
+    </g>
+    <g>
+      <rect x="678" y="70" width="168" height="70" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+      <text x="762.0" y="104" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B1220">Docker</text>
+      <text x="762.0" y="126" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">isolated runtime</text>
+    </g>
+    <g>
+      <rect x="678" y="168" width="168" height="70" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+      <text x="762.0" y="202" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B1220">PostgreSQL</text>
+      <text x="762.0" y="224" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">per environment</text>
+    </g>
+    <g>
+      <rect x="890" y="118" width="174" height="78" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.55"/>
+      <text x="977.0" y="152" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B1220">Nginx</text>
+      <text x="977.0" y="174" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">domain routing</text>
+    </g>
+
+  <rect x="36" y="286" width="1028" height="48" rx="12" fill="#F1F5F9" stroke="#E2E8F0"/>
+  <text x="56" y="316" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#475569">Bring your own server</text>
+  <text x="280" y="316" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#475569">Scheduled backups and restore</text>
+  <text x="560" y="316" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#475569">Per-environment monitoring</text>
+  <text x="820" y="316" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#0284C7">Odoo 11 → 20</text>
+</svg>

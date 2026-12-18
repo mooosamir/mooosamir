@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="28" viewBox="0 0 1100 28" role="img" aria-label="">
+  <line x1="0" y1="14" x2="520" y2="14" stroke="#E2E8F0" stroke-width="1.5"/>
+  <line x1="580" y1="14" x2="1100" y2="14" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="538" y="8" width="12" height="12" rx="2" transform="rotate(45 544 14)" fill="#0284C7">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="544" cy="14" r="2.2" fill="#F8FAFC"/>
+</svg>

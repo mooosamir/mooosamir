@@ -186,9 +186,9 @@ MCP bridges, JSON-RPC automation, and agent-driven Odoo operations for internal 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mooosamir/mooosamir/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mooosamir/mooosamir/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mooosamir/mooosamir/output/github-contribution-grid-snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-light.svg">
+  <img alt="Contribution graph" src="./assets/contribution-dark.svg" width="100%">
 </picture>
 
 <br/>
